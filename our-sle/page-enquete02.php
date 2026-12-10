@@ -3,6 +3,10 @@
  * アンケート結果 第2回 治療と暮らしのリアル | わたしたちのSLE
  * 元ファイル: enquete/enquete02.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'enquete02';
 get_header();
 ?>

@@ -3,6 +3,10 @@
  * わたしたちのSLE | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: index.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 // header.phpのoursle_center_id()がこの値を取り出せるように
 // get_header()より前に、toppageがセットされる
 $GLOBALS['oursle_center_id'] = 'toppage';

@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 
 /**
  * ヘッダー（共通）

@@ -5,6 +5,10 @@
  *
  * @package oursle
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'blog-article';
 get_header();
 ?>

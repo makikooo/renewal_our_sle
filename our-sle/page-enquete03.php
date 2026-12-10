@@ -3,6 +3,10 @@
  * アンケート結果 第3回 みんなのお悩みQ&A | わたしたちのSLE
  * 元ファイル: enquete/enquete03.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'enquete03';
 get_header();
 ?>

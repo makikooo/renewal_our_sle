@@ -3,6 +3,10 @@
  * お薬について | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: check-sle/aboutmedicine.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'aboutmedicine';
 $GLOBALS['oursle_center_class'] = 'diagnosis center__column';
 get_header();

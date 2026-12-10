@@ -3,6 +3,10 @@
  * こころ | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: support-sle/kokoro-care.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'about__sle';
 $GLOBALS['oursle_center_class'] = 'diagnosis center__column';
 get_header();

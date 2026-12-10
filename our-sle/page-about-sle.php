@@ -3,6 +3,10 @@
  * SLEとは | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: menu-sle/about-sle.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'about__sle_';
 get_header();
 ?>

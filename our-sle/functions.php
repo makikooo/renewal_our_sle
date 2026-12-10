@@ -104,8 +104,20 @@ function oursle_enqueue_assets() {
 	if ( is_page( 'contact' ) && oursle_recaptcha_enabled() ) {
 		wp_enqueue_script( 'google-recaptcha', 'https://www.google.com/recaptcha/api.js', array(), null, array( 'in_footer' => true ) );
 	}
+
+	// 寛解アンケートの円グラフ（Chart.js は CDN。指紋確認は inc/security.php）
+	if ( is_page( 'remission' ) ) {
+		wp_enqueue_script( 'chartjs', 'https://cdn.jsdelivr.net/npm/chart.js@3.0.0/dist/chart.min.js', array(), null, array( 'in_footer' => true ) );
+		wp_enqueue_script( 'oursle-remission-chart', THEME_URI . '/assets/js/remission-chart.js', array( 'chartjs' ), oursle_asset_ver( '/assets/js/remission-chart.js' ), array( 'in_footer' => true ) );
+	}
 }
 add_action( 'wp_enqueue_scripts', 'oursle_enqueue_assets' );
+
+/**
+ * セキュリティ強化（ヘッダー・XML-RPC停止・ログイン名の保護など）。
+ * 実体は inc/security.php に分離している。
+ */
+require_once get_template_directory() . '/inc/security.php';
 
 /**
  * <title> の区切り文字をサイトに合わせる
@@ -328,7 +340,17 @@ function oursle_count_views() {
 		return;
 	}
 	if ( ! headers_sent() ) {
-		setcookie( $cookie, '1', time() + 6 * HOUR_IN_SECONDS, COOKIEPATH ? COOKIEPATH : '/' );
+		setcookie(
+			$cookie,
+			'1',
+			array(
+				'expires'  => time() + 6 * HOUR_IN_SECONDS,
+				'path'     => COOKIEPATH ? COOKIEPATH : '/',
+				'secure'   => is_ssl(),   // https のときだけ送る
+				'httponly' => true,       // JavaScript から読めないようにする
+				'samesite' => 'Lax',      // 他のサイトからの送信には付けない
+			)
+		);
 	}
 	$count = (int) get_post_meta( $post_id, 'oursle_views', true );
 	update_post_meta( $post_id, 'oursle_views', $count + 1 );
@@ -630,6 +652,17 @@ function oursle_handle_contact() {
 	// 確認画面の「修正する」→ 入力画面へ戻す（バリデーションはしない）
 	if ( 'edit' === $step ) {
 		$GLOBALS['oursle_contact']['mode'] = 'input';
+		return;
+	}
+
+	// 連続送信の制限（inc/security.php）。同じIPアドレスから、
+	// 確認画面へ進むのは1時間に20回まで、送信は1時間に5回まで。
+	$limited = ( 'send' === $step )
+		? oursle_rate_limited( 'contact_send', 5, HOUR_IN_SECONDS )
+		: oursle_rate_limited( 'contact_confirm', 20, HOUR_IN_SECONDS );
+	if ( $limited ) {
+		$GLOBALS['oursle_contact']['mode']        = 'input';
+		$GLOBALS['oursle_contact']['errors']['_'] = '短い時間に何度も送信されたため、受け付けを一時的に止めています。1時間ほどあけて、もう一度お試しください。';
 		return;
 	}
 

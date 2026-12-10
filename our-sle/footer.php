@@ -5,6 +5,10 @@
  *
  * @package oursle
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 ?>
       <img class="footer__top-img" src="<?= THEME_URI ?>/assets/images/background/bg_yellow02.webp" alt="">
       <footer class="footer">

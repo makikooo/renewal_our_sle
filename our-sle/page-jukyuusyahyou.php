@@ -3,6 +3,10 @@
  * 受給者証 使い道もっとある | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: check-sle/jukyuusyahyou.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'jukyuusya';
 get_header();
 ?>

@@ -3,6 +3,10 @@
  * ページが見つかりませんでした | わたしたちのSLE | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: 404.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'page404';
 get_header();
 ?>

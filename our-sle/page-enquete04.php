@@ -2,6 +2,10 @@
 /**
  * アンケート結果 第4回 仕事のこと | わたしたちのSLE
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'enquete04';
 get_header();
 ?>

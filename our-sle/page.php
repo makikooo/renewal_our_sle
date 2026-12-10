@@ -6,6 +6,10 @@
  *
  * @package oursle
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'page';
 get_header();
 ?>

@@ -7,6 +7,10 @@
  *
  * @package oursle
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id']    = 'tag__archive';
 $GLOBALS['oursle_center_class'] = 'diagnosis center__column';
 get_header();

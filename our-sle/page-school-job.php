@@ -3,6 +3,10 @@
  * 仕事・学校 | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: support-sle/school-job.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'school__job';
 get_header();
 ?>

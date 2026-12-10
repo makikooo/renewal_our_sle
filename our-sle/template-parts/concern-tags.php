@@ -16,6 +16,10 @@
  * @package oursle
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
+
 $concern_tags = array(
 	array( 'slug' => 'symptoms',      'label' => 'だるさ' ),
 	array( 'slug' => 'kokoro-care',   'label' => '不安' ),

@@ -3,6 +3,10 @@
  * アンケート結果 第1回 コロナワクチンについて | わたしたちのSLE
  * 元ファイル: enquete/enquete01.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'enquete01';
 get_header();
 ?>

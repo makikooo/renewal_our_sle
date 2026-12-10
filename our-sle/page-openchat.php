@@ -3,6 +3,10 @@
  * SLEのオープンチャット | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: communication-sle/openchat.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'about__sle_';
 get_header();
 ?>

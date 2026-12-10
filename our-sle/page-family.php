@@ -3,6 +3,10 @@
  * ご家族や身近な方へ | わたしたちのSLE | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: family.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'first';
 get_header();
 ?>

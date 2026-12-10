@@ -1,4 +1,23 @@
-# SMTP パスワードを含む設定ファイルへの直接アクセスを禁止する
-<FilesMatch "^mail-config(\.sample)?\.php$">
+# テーマフォルダの中のファイルを、ブラウザから直接開かせないための設定
+
+# PHPファイルは WordPress がサーバーの中で読み込むだけなので、
+# ブラウザから直接開くことはすべて禁止する（SMTPパスワードを含む mail-config.php も含む）
+<FilesMatch "\.php$">
   Require all denied
 </FilesMatch>
+
+# 説明書・設定・控え・ログなどのファイル
+<FilesMatch "(\.(md|txt|json|lock|log|sh|bak|old|orig|swp|dist)|~)$">
+  Require all denied
+</FilesMatch>
+
+# ドットで始まるファイル（.htaccess .git .env など）
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+# html/ フォルダ（WordPress 化する前の控え）は公開しない
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^html(/|$) - [F,L]
+</IfModule>

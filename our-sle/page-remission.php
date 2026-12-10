@@ -3,6 +3,10 @@
  * 社会的寛解とは | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: menu-sle/remission.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'about__sle';
 get_header();
 ?>
@@ -87,25 +91,7 @@ get_header();
           <canvas id="myPieChart">
           
         </div>
-        <script src="https://cdn.jsdelivr.net/npm/chart.js@3.0.0/dist/chart.min.js"></script>
-        <script>
-          const ctx = document.getElementById("myPieChart");
-          const myPieChart = new Chart(ctx, {
-            type: 'pie', // 円グラフを使用
-            data: {
-              labels: ["なっている", "なっていない"],
-              datasets: [{
-                backgroundColor: [
-                  "#00B900",
-                  "#B5E1FF"
-                ],
-                data: [16, 17]
-              }]
-            },
-            options: {
-            }
-          });
-        </script>
+        <?php // 円グラフの描画は assets/js/remission-chart.js（functions.php で読み込み） ?>
         <p>アンケートのご協力ありがとうございました</p>
       </section>
       

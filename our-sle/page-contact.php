@@ -4,6 +4,10 @@
  * 元ファイル: contact.php
  * 送信処理は functions.php の oursle_handle_contact() が行います。
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'contact';
 get_header();
 

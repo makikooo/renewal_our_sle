@@ -5,6 +5,10 @@
  * @package oursle
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
+
 // パスワード保護記事ではコメントを表示しない
 if ( post_password_required() ) {
 	return;

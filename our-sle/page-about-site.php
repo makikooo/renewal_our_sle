@@ -3,6 +3,10 @@
  * このサイトについて | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: about-site.html
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // 直接アクセス禁止
+}
 $GLOBALS['oursle_center_id'] = 'about__site';
 get_header();
 ?>
