@@ -65,7 +65,7 @@ get_header();
         <h2 class="pics__title">おすすめのページ</h2>
         <div class="pics__links">
           <a href="<?php echo esc_url( home_url( '/jukyuusyahyou/' ) ); ?>" class="pics__left-link">
-            <img class="thumbnail" src="<?= THEME_URI ?>/assets/images/thumbnails/thumbnail_jukyuusya.webp" alt="便利な受給者票の使い方のサムネイル">
+            <img class="thumbnail" src="<?= THEME_URI ?>/assets/images/thumbnails/thumbnail_jukyuusya.webp" alt="便利な受給者証の使い方のサムネイル">
             <div class="button">
               <span>つづきを読む</span>
               <i class="fa-regular fa-circle-right fa-2xl" style="color: #71936d;"></i>

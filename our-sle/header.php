@@ -114,7 +114,7 @@
         <li><a href="<?php echo esc_url(home_url('/results/')); ?>"><span class="green"></span>検査結果の見方</a></li>
         <li><a href="<?php echo esc_url(home_url('/aboutmedicine/')); ?>"><span class="orange"></span>お薬について</a></li>
         <li><a href="<?php echo esc_url(home_url('/system/')); ?>"><span class="red"></span>医療費の制度</a></li>
-        <li><a href="<?php echo esc_url(home_url('/jukyuusyahyou/')); ?>"><span class="green"></span>医療費以外の受給者票</a></li>
+        <li><a href="<?php echo esc_url(home_url('/jukyuusyahyou/')); ?>"><span class="green"></span>医療費以外の受給者証</a></li>
         <li><a href="<?php echo esc_url(home_url('/nanbyouteate/')); ?>"><span class="orange"></span>難病手当</a></li>
         <li><a href="<?php echo esc_url(home_url('/tourokusyou/')); ?>"><span class="red"></span>登録者証</a></li>
       </ul>

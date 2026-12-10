@@ -1,6 +1,6 @@
 <?php
 /**
- * 受給者票 使い道もっとある | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
+ * 受給者証 使い道もっとある | SLE（全身性エリテマトーデス）を患者目線でやさしく解説
  * 元ファイル: check-sle/jukyuusyahyou.html
  */
 $GLOBALS['oursle_center_id'] = 'jukyuusya';
@@ -10,12 +10,12 @@ get_header();
         <ul class="breadcrumb__list">
           <li class="breadcrumb__item"><a class="breadcrumb__link" href="<?php echo esc_url( home_url( '/' ) ); ?>">トップページ</a></li>
           <li class="breadcrumb__item"><a class="breadcrumb__link" href="#">調べたいこと</a></li>
-          <li class="breadcrumb__item"><a class="breadcrumb__link" href="#">受給者票 使い道もっとある</a></li>
+          <li class="breadcrumb__item"><a class="breadcrumb__link" href="#">受給者証 使い道もっとある</a></li>
         </ul>
         <a class="logo__link pc_only" href="<?php echo esc_url( home_url( '/' ) ); ?>">
           <img class="logo" src="<?= THEME_URI ?>/assets/images/logo.webp" alt="わたしたちのSLE">
         </a>
-        <h1 class="title">受給者票 使い道もっとある</h1>
+        <h1 class="title">受給者証 使い道もっとある</h1>
       </section>
       
       <section class="sec01">
@@ -221,7 +221,7 @@ get_header();
             <span class="bold">失敗しないコツ</span><br>
             ・先に精算しない（あとから割引不可の所がある）<br>
             ・入庫時に呼出ボタンがある所は入場時申告（羽田など）<br>
-            ・迷ったら出口の係員／インターホンで「特定疾患（指定難病）の受給者証で、駐車料金の減免は対象ですか？」 と聞いて、受給者証（原本）を見せる
+            ・迷ったら出口の係員／インターホンで「指定難病の受給者証で、駐車料金の減免は対象ですか？」 と聞いて、受給者証（原本）を見せる
           </div>
         </details>
         

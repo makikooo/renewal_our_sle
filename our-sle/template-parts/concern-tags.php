@@ -25,7 +25,7 @@ $concern_tags = array(
 	array( 'slug' => 'sle-life-tips', 'label' => '生活のコツ' ),
 	array( 'slug' => 'treatment',     'label' => '薬' ),
 	array( 'slug' => 'about-sle',     'label' => 'SLEとは' ),
-	array( 'slug' => 'jukyuusyahyou', 'label' => '受給者票の使い道' ),
+	array( 'slug' => 'jukyuusyahyou', 'label' => '受給者証の使い道' ),
 	array( 'slug' => 'system',        'label' => '医療費の制度' ),
 	array( 'slug' => 'nanbyouteate',  'label' => '難病手当' ),
 	array( 'slug' => 'tourokusyou',   'label' => '難病登録証' ),

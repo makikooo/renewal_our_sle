@@ -61,7 +61,7 @@ get_header();
       <div class="bg-lightGreen">
         <a href="<?php echo esc_url( home_url( '/jukyuusyahyou/' ) ); ?>" class="sec02 bg-lightYellow">
           <div class="menu-sle">
-            <h2 class="sub-title">受給者票 <br class="sp_only">使い道もっとある</h2>
+            <h2 class="sub-title">受給者証 <br class="sp_only">使い道もっとある</h2>
             <p>受給者証で使えるサービスを紹介します。</p>
           </div>
           <div class="section__button">
