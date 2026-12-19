@@ -118,7 +118,8 @@ get_header();
               <p class="med-card__generic">ヒドロキシクロロキン</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">SLEと診断されたら最初に飲むことが多い薬です。過剰な免疫反応をおだやかにおさえ、関節痛・発疹・倦怠感などの症状をやわらげます。ステロイドの量を減らすことも期待できます。</p>
+              <p class="med-card__text">SLEと皮膚エリテマトーデスに使われる飲み薬です。目の副作用を早く見つけるため、飲む前と飲んでいる間に眼科の検査をします。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/plaquenil/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
         </div>
@@ -141,7 +142,8 @@ get_header();
               <p class="med-card__generic">プレドニゾロン</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">少し前までは治療の中心となる薬でした。今はできるだけ少ない量・短い期間にしようとしています。それでも、急な悪化をおさえたいときには現在でも使われます。</p>
+              <p class="med-card__text">炎症や免疫の働きをおさえる飲み薬で、SLEを含むたくさんの病気に使われます。自分の判断で急にやめたり減らしたりすると、熱・頭痛・食欲がない・力が入らないなどが出ることがあるので、主治医の指示どおりに飲みます。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/steroid/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -152,7 +154,8 @@ get_header();
               <p class="med-card__generic">ロキソプロフェン</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">痛みや熱、炎症をおさえる薬です。関節の痛みや発熱など、SLEの症状をやわらげるために使われることがあります。ただし腎臓への負担になることがあるため、使い方には注意が必要です。</p>
+              <p class="med-card__text">炎症をおさえて、痛みや熱をやわらげる飲み薬です。説明書には、副作用の無菌性髄膜炎がSLEの人に起こりやすいと書かれています。空腹のときに飲むのはさけます。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/nsaid/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
         </div>
@@ -174,7 +177,8 @@ get_header();
               <p class="med-card__generic">ミコフェノール酸モフェチル</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">免疫の働きをおさえて、臓器へのダメージを防ぐ薬です。ステロイドと組み合わせて使うことが多く、ステロイドを減らす助けにもなります。妊娠中は使えないため、使用中は避妊が必要です。</p>
+              <p class="med-card__text">免疫の働きをおさえる飲み薬で、SLEではループス腎炎に使われます。おなかの赤ちゃんに影響が出るおそれがあるため、妊娠中は使えず、避妊が必要です。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/cellcept/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -184,7 +188,8 @@ get_header();
               <p class="med-card__generic">タクロリムス</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">免疫の働きを強力におさえる薬で、主にループス腎炎の治療に使われます。効果が高い一方、腎臓や血圧への影響が出ることがあるため、定期的な血液検査が必要です。</p>
+              <p class="med-card__text">免疫の働きをおさえる飲み薬で、ステロイドで十分に効かない、または副作用で使いにくいループス腎炎に使われます。血液の中の薬の濃さをはかりながら量を決めます。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/prograph/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -194,7 +199,8 @@ get_header();
               <p class="med-card__generic">アザチオプリン</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">免疫の働きをおさえる薬で、ステロイドを減らすサポート役として使われることが多いです。効果が出るまでに時間がかかりますが、長い期間にわたって病気を落ち着かせるのに役立ちます。</p>
+              <p class="med-card__text">免疫の働きをおさえる飲み薬で、ほかの治療で十分に効かないSLEなどに使われます。飲み始めは1〜2週間に1回、血液などの検査をします。アザニンも同じ成分の薬です。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/imuran/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -204,7 +210,8 @@ get_header();
               <p class="med-card__generic">メトトレキサート</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">関節リウマチの治療に用いられ、免疫の働きをおさえて炎症を鎮める薬です。関節の症状や皮膚症状に効果が期待できます。飲むのは週1回だけですが、葉酸を一緒に補うことが大切です。</p>
+              <p class="med-card__text">関節リウマチなどに使われる飲み薬です。毎日ではなく、1週間のうち決められた日だけ飲みます。患者向医薬品ガイドにSLEは書かれていません。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/methotrexate/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -214,7 +221,8 @@ get_header();
               <p class="med-card__generic">エベロリムス</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">免疫の働きをおさえる薬で、主にループス腎炎の治療に使われます。プログラフと似た仲間の薬ですが、腎臓への負担が比較的少ないとされ、状況に応じて使い分けられます。</p>
+              <p class="med-card__text">免疫の働きをおさえる飲み薬です。患者向医薬品ガイドに書かれている使い道は、心臓・腎臓・肝臓の移植のあとの拒絶反応をおさえることです。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/certican/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -224,7 +232,8 @@ get_header();
               <p class="med-card__generic">シクロスポリン</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">免疫の働きをおさえる薬で、ループス腎炎などの治療に使われます。プログラフと同じ仲間の薬です。腎臓や血圧への影響が出ることがあるため、定期的な検査が必要です。</p>
+              <p class="med-card__text">免疫の働きをおさえる飲み薬で、移植のあとの拒絶反応やネフローゼ症候群などに使われます。血液の中の薬の濃さをはかりながら量を調節します。患者向医薬品ガイドにSLEは書かれていません。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/neoral/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -234,7 +243,19 @@ get_header();
               <p class="med-card__generic">タクロリムス</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">プログラフと同じ成分の薬で、効果や注意点も同じです。免疫の働きをおさえて臓器へのダメージを防ぎます。腎臓や血圧への影響があるため、定期的な血液検査が欠かせません。</p>
+              <p class="med-card__text">プログラフと同じ成分（タクロリムス）の、1日1回朝に飲む薬です。患者向医薬品ガイドに書かれている使い道は、移植のあとの拒絶反応をおさえることです。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/graceptor/' ) ); ?>">くわしく見る</a>
+            </div>
+          </div>
+          <div class="med-card">
+            <img class="med-card__img" src="<?= THEME_URI ?>/assets/images/medicine/tenteki.webp" alt="点滴のイラスト">
+            <div class="med-card__head">
+              <p class="med-card__name">エンドキサン</p>
+              <p class="med-card__generic">シクロホスファミド</p>
+            </div>
+            <div class="med-card__body">
+              <p class="med-card__text">ほかの治療で十分に効かないSLEなどに使われる薬です。点滴と飲み薬があります。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/endoxan/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
         </div>
@@ -256,7 +277,8 @@ get_header();
               <p class="med-card__generic">ベリムマブ</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">SLEの治療のために開発された薬で、異常に活発になったB細胞の働きをおさえます。注射または点滴で投与します。ステロイドを減らす助けにもなり、再発を防ぐ効果が期待できます。</p>
+              <p class="med-card__text">「Bリンパ球刺激因子（BLyS）」にくっついて、SLEの病気の勢いをおさえる注射の薬です。ステロイドや免疫抑制剤で治療しても病気の勢いが残るときに、今の治療に足して使います。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/benlysta/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -266,7 +288,8 @@ get_header();
               <p class="med-card__generic">アニフロルマブ</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">免疫の働きを過剰に強くしてしまう「1型インターフェロン」というたんぱく質の働きをおさえる薬です。点滴で投与します。皮下注射（自己注射）のタイプもあります。</p>
+              <p class="med-card__text">「I型インターフェロン」の受け皿にくっついて、SLEの病気の勢いをおさえる点滴の薬です。今までの治療で十分に効かないときに、今の治療に足して使います。4週間に1回点滴します。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/safneroo/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -276,7 +299,8 @@ get_header();
               <p class="med-card__generic">リツキシマブ</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">抗がん剤にも使われ、厳重に管理されている薬です。B細胞そのものを減らす力の強い薬で、ループス腎炎などに使えるようになりました。点滴で投与し、入院して受けることが多いです。</p>
+              <p class="med-card__text">Bリンパ球の目印（CD20）にくっついて、Bリンパ球を減らす点滴の薬です。SLEでは、今までの治療で十分に効かないループス腎炎に使われます。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/rituximab/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
           <div class="med-card">
@@ -286,7 +310,8 @@ get_header();
               <p class="med-card__generic">トシリズマブ</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">IL-6という炎症のスイッチを止める生物学的製剤です。関節リウマチに使われ、ループス血管炎にも使われることがあります。点滴（静脈）タイプもあります。</p>
+              <p class="med-card__text">炎症を起こす「IL-6」の働きをおさえる注射の薬で、関節リウマチなどに使われます。点滴と皮下注射があります。患者向医薬品ガイドにSLEは書かれていません。</p>
+              <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/actemra/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
         </div>
@@ -308,7 +333,7 @@ get_header();
               <p class="med-card__generic">カルシトリオール</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">腎臓の働きが低下すると不足しがちな、活性型ビタミンDを補う薬です。骨を丈夫に保つ働きがあり、長い期間ステロイドを使っている場合などに処方されることがあります。</p>
+              <p class="med-card__text">活性型ビタミンDの飲み薬です。骨粗しょう症や、慢性腎不全などでビタミンDの働きが足りないときの症状に使われます。血液のカルシウムの値を見ながら量を決めます。</p>
             </div>
           </div>
           <div class="med-card">
@@ -318,7 +343,7 @@ get_header();
               <p class="med-card__generic">アルファカルシドール</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">骨粗しょう症の治療に広く使われる活性型ビタミンD3製剤です。骨折のリスクを減らす効果が期待できます。</p>
+              <p class="med-card__text">活性型ビタミンD3の飲み薬です。骨粗しょう症や、慢性腎不全などでビタミンDの働きが足りないときの症状に使われます。血液のカルシウムの値を見ながら量を決めます。</p>
             </div>
           </div>
           <div class="med-card">
@@ -328,7 +353,7 @@ get_header();
               <p class="med-card__generic">ベラプロストナトリウム</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">血管を広げて血流をよくする薬です。手足の先が白くなったり青くなったりするレイノー現象の予防や、末端の血流改善に使われます。出血しやすい状態のときは使えません。</p>
+              <p class="med-card__text">血液の流れをよくする飲み薬で、慢性動脈閉塞症による潰瘍・痛み・冷えや、原発性肺高血圧症に使われます。出血している人や、妊娠中の人は使えません。</p>
             </div>
           </div>
           <div class="med-card">
@@ -338,7 +363,7 @@ get_header();
               <p class="med-card__generic">アレンドロン酸Naゼリー</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">骨を壊す働きをおさえて骨を丈夫に保つ薬です。長い期間ステロイドを使うと骨がもろくなりやすいため、骨粗しょう症の予防・治療に使われます。週1回、起床後すぐに水で服用します。</p>
+              <p class="med-card__text">骨粗しょう症の薬です。週1回、朝起きたときに水（約180mL）と一緒に飲みます。飲んだあと少なくとも30分は横にならず、水以外の飲食やほかの薬もさけます。</p>
             </div>
           </div>
           <div class="med-card">
@@ -348,7 +373,7 @@ get_header();
               <p class="med-card__generic">エルトロンボパグ</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">血小板を増やす働きをうながす薬です。SLEでは血小板が減少することがあり、ほかの治療で効果が不十分な場合に使われます。1日1回、食事の前後2時間を空けて服用します。</p>
+              <p class="med-card__text">血小板を増やす飲み薬で、慢性特発性血小板減少性紫斑病や再生不良性貧血に使われます。1日1回、食事の前後2時間をさけた空腹のときに飲みます。</p>
             </div>
           </div>
           <div class="med-card">
@@ -358,7 +383,7 @@ get_header();
               <p class="med-card__generic">ボノテオ錠・リカルボン錠</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">骨を壊す働きをおさえて骨を丈夫に保つ薬です。長い期間ステロイドを使うと骨がもろくなりやすいため、骨粗しょう症の予防・治療に使われます。月1回または週1回服用するタイプがあります。</p>
+              <p class="med-card__text">骨粗しょう症の薬です。1日1回飲むタイプと、4週間に1回飲むタイプがあります。朝起きたときに水と一緒に飲み、少なくとも30分は横にならず、水以外の飲食やほかの薬もさけます。</p>
             </div>
           </div>
           <div class="med-card">
@@ -368,7 +393,7 @@ get_header();
               <p class="med-card__generic">アクトネル・ベネット</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">骨を壊す働きをおさえて骨を丈夫に保つ薬です。長い期間ステロイドを使うと骨がもろくなりやすいため、骨粗しょう症の予防・治療に使われます。毎日・週1回・月1回と服用タイプが選べます。</p>
+              <p class="med-card__text">骨粗しょう症の薬です。1日1回・週1回・月1回に飲むタイプがあります。朝起きたときに水と一緒に飲み、少なくとも30分は横にならず、水以外の飲食やほかの薬もさけます。</p>
             </div>
           </div>
         </div>
@@ -390,7 +415,7 @@ get_header();
               <p class="med-card__generic">ヘパリン類似物質</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">皮膚の保湿や血行を改善する薬です。SLEでは皮膚が乾燥しやすく、炎症や傷つきやすい状態になりやすいため、皮膚のケアとして処方されることがあります。クリームやローションなど剤形が選べます。</p>
+              <p class="med-card__text">乾燥肌（皮脂欠乏症）、しもやけ、ケロイド、血行障害による痛みや炎症などに使う塗り薬です。クリーム・ソフト軟膏・ローション・フォームがあります。血が止まりにくい病気の人は使えません。</p>
             </div>
           </div>
           <div class="med-card">
@@ -400,7 +425,7 @@ get_header();
               <p class="med-card__generic">ベタメタゾン酪酸エステルプロピオン酸エステル</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">皮膚の炎症をおさえるステロイド外用薬です。SLEでは皮膚に赤みや発疹が出ることがあり、その症状をやわらげるために使われます。強めのステロイドのため、長い期間の使用には注意が必要です。</p>
+              <p class="med-card__text">皮膚の炎症をおさえるステロイドの塗り薬です。湿疹・皮膚炎、乾癬、慢性円板状エリテマトーデスなどに使われます。細菌・カビ・ウイルスなどによる皮膚の感染症には使えません。</p>
             </div>
           </div>
           <div class="med-card">
@@ -410,7 +435,7 @@ get_header();
               <p class="med-card__generic">アルプロスタジル アルファデクス</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">皮膚の潰瘍や床ずれの治療に使う軟膏です。血流を改善して傷の回復を助ける働きがあります。SLEで皮膚に潰瘍ができたときや、血流が悪くなった部位のケアに使われることがあります。</p>
+              <p class="med-card__text">床ずれ（褥瘡）や、やけど・糖尿病などによる皮膚の潰瘍に使う軟膏です。出血している人、重い心不全の人、妊娠中の人は使えません。</p>
             </div>
           </div>
           <div class="med-card">
@@ -420,9 +445,31 @@ get_header();
               <p class="med-card__generic">タクロリムス水和物軟膏</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">ステロイドとは異なる成分で皮膚の炎症をおさえる塗り薬です。顔や首など皮膚の薄い部分にも使いやすく、SLEの皮膚症状である赤みや発疹の治療に使われることがあります。</p>
+              <p class="med-card__text">アトピー性皮膚炎の塗り薬です。ステロイドの塗り薬で効果が足りないときや、副作用で使えないときに使います。大人用（0.1%）は、1回5g（チューブ1本）までです。</p>
             </div>
           </div>
+        </div>
+        <p class="about-sle__text">
+          カードの文は、患者向医薬品ガイドや電子添文（お薬の公式の説明書）をもとに書いています。くわしいページがあるお薬は、そのページの下に出典をのせています。使う量や回数は人によって違うので、必ず主治医・薬剤師の説明にしたがってください。
+        </p>
+        <div class="syutten_wrapper">
+          <p>
+            参考・出典（くわしいページがないお薬）<br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001337" target="_blank" rel="noopener noreferrer">ロカルトロールカプセル 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051577" target="_blank" rel="noopener noreferrer">アルファロール 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00013762" target="_blank" rel="noopener noreferrer">プロサイリン錠 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061308" target="_blank" rel="noopener noreferrer">ボナロン経口ゼリー 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059188" target="_blank" rel="noopener noreferrer">レボレード錠 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056595" target="_blank" rel="noopener noreferrer">ボノテオ錠1mg 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059759" target="_blank" rel="noopener noreferrer">ボノテオ錠50mg 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048472" target="_blank" rel="noopener noreferrer">アクトネル錠2.5mg 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052874" target="_blank" rel="noopener noreferrer">アクトネル錠17.5mg 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00061290" target="_blank" rel="noopener noreferrer">アクトネル錠75mg 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00070947" target="_blank" rel="noopener noreferrer">ヒルドイド 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056326" target="_blank" rel="noopener noreferrer">アンテベート 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051190" target="_blank" rel="noopener noreferrer">プロスタンディン軟膏 電子添文（KEGG MEDICUS）</a><br>
+            <a href="https://www.info.pmda.go.jp/downfiles/ph/GUI/730155_2699709M1028_4_00G.pdf" target="_blank" rel="noopener noreferrer">プロトピック軟膏0.1% 患者向医薬品ガイド（2026年10月更新）</a>
+          </p>
         </div>
       </section>
 

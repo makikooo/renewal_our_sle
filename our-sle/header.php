@@ -120,6 +120,7 @@ if ( ! defined( 'ABSPATH' ) ) {
         <li><a href="<?php echo esc_url(home_url('/jukyuusyahyou/')); ?>"><span class="green"></span>医療費以外の受給者証</a></li>
         <li><a href="<?php echo esc_url(home_url('/nanbyouteate/')); ?>"><span class="orange"></span>難病手当</a></li>
         <li><a href="<?php echo esc_url(home_url('/tourokusyou/')); ?>"><span class="red"></span>登録者証</a></li>
+        <li><a href="<?php echo esc_url(home_url('/kiatu/')); ?>"><span class="green"></span>気圧変動予測</a></li>
       </ul>
 
       <div class="nav__category-header">

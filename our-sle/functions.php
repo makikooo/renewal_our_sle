@@ -110,6 +110,12 @@ function oursle_enqueue_assets() {
 		wp_enqueue_script( 'chartjs', 'https://cdn.jsdelivr.net/npm/chart.js@3.0.0/dist/chart.min.js', array(), null, array( 'in_footer' => true ) );
 		wp_enqueue_script( 'oursle-remission-chart', THEME_URI . '/assets/js/remission-chart.js', array( 'chartjs' ), oursle_asset_ver( '/assets/js/remission-chart.js' ), array( 'in_footer' => true ) );
 	}
+
+	// 気圧変動予測のグラフ（天気データはサーバーの受け口 inc/kiatu.php から受け取る）
+	if ( is_page( 'kiatu' ) ) {
+		wp_enqueue_script( 'chartjs', 'https://cdn.jsdelivr.net/npm/chart.js@3.0.0/dist/chart.min.js', array(), null, array( 'in_footer' => true ) );
+		wp_enqueue_script( 'oursle-kiatu', THEME_URI . '/assets/js/kiatu.js', array( 'chartjs' ), oursle_asset_ver( '/assets/js/kiatu.js' ), array( 'in_footer' => true ) );
+	}
 }
 add_action( 'wp_enqueue_scripts', 'oursle_enqueue_assets' );
 
@@ -132,6 +138,13 @@ add_filter( 'document_title_separator', 'oursle_title_separator' );
  * 実体は inc/seo.php に分離している。
  */
 require_once get_template_directory() . '/inc/seo.php';
+
+/**
+ * お薬ごとのページ（/aboutmedicine/{slug}/）の共通部品。
+ */
+require_once get_template_directory() . '/inc/medicine.php';
+// 気圧変動予測ページ（API キーをブラウザに渡さないための受け口）
+require_once get_template_directory() . '/inc/kiatu.php';
 
 /**
  * ブログ（更新情報一覧）のURLを返す。

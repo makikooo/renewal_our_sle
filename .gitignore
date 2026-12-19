@@ -1,6 +1,8 @@
 # === 機密情報（絶対にコミットしない） ===
 # メール送信パスワード・reCAPTCHA秘密鍵などを含む（全ディレクトリで除外）
 mail-config.php
+# 気圧ページ用の OpenWeatherMap API キー
+kiatu-config.php
 # WordPress本体設定（DB認証情報を含む）
 wp-config.php
 
