@@ -187,9 +187,9 @@ if ( ! defined( 'ABSPATH' ) ) {
     <!-- ローディング -->
     <div id="loading">
       <div class="loading__inner">
-        <h1 class="loading__title">
+        <div class="loading__title">
           <img src="<?= THEME_URI ?>/assets/images/logo.webp" alt="">
-        </h1>
+        </div>
         <p class="loading__text">
           あなたは一人じゃない
         </p>

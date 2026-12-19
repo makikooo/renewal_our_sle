@@ -331,6 +331,9 @@ h1 {
 }
 
 .loading__title {
+  /* もとは h1 だったので、見た目を h1 のときと同じにする */
+  margin: 0 0 0.67em;
+  padding-top: 30px;
   font-size: 2rem;
   font-weight: 400;
   color: #666;

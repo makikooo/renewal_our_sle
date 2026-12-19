@@ -49,17 +49,17 @@ function oursle_seo_descriptions() {
 			// 困っている
 			'menu-support'  => '仕事・学校、こころ、妊娠・出産、受診の目安など、SLEで困ったときに役立つ情報をまとめたもくじページです。',
 			'school-job'    => 'SLEとつきあいながら働く・学ぶための工夫。職場や学校への伝え方、通院との両立のヒントをまとめました。',
-			'kokoro-care'   => 'SLEの不安やつらさとどう向き合うか。こころのケアやメンタルを保つためのヒントを、患者目線でやさしくまとめました。',
+			'kokoro-care'   => 'SLEの不安やつらさとどう向き合うか。ストレスとSLEの関係や、こころのケアやメンタルを保つためのヒントを、患者目線でやさしくまとめました。',
 			'sle-life-tips' => '紫外線対策や体調管理など、SLEの症状とうまく付き合いながら毎日を過ごすための生活のコツをまとめました。',
 			'doctor'        => 'SLEの治療を続けるうえで大切な、主治医との信頼関係の築き方や、通院・相談のコツをまとめました。',
 			'care-guide'    => 'SLEで「これは受診すべき？」と迷ったときの目安。再燃のサインや受診の判断ポイントをわかりやすく解説します。',
 			'pregnancy'     => 'SLEの妊娠・出産で知っておきたいこと。計画妊娠や治療との両立、注意点を患者目線でやさしくまとめました。',
-			'faq'           => '妊娠・出産、再燃、通院など、SLE（全身性エリテマトーデス）についてよく寄せられる質問にQ&A形式でお答えします。',
+			'faq'           => '妊娠・出産、再燃、風邪をひいたとき、通院など、SLE（全身性エリテマトーデス）についてよく寄せられる質問にQ&A形式でお答えします。',
 
 			// 調べたい
 			'menu-check'    => '検査結果の見方、お薬、医療費の制度など、SLEについて調べたいことをまとめたもくじページです。',
 			'results'       => '血液検査・尿検査・補体・炎症反応など、SLEの検査結果の見方と再燃の指標を、患者目線でやさしく解説します。',
-			'aboutmedicine' => 'ステロイド・免疫抑制剤・生物学的製剤・プラケニルなど、SLEで使われるお薬の種類と特徴をわかりやすくまとめました。',
+			'aboutmedicine' => 'SLEの治療薬一覧。ステロイド・免疫抑制剤・生物学的製剤・プラケニルなどの種類と特徴をわかりやすくまとめました。',
 			'system'        => '指定難病の医療費助成・高額療養費・自立支援医療・医療費控除など、SLEで使える医療費の制度をわかりやすく解説します。',
 			'jukyuusyahyou' => '特定医療費（指定難病）受給者証でできる、医療費以外の減免やサービスを患者目線でまとめました。',
 			'nanbyouteate'  => 'お住まいの市区町村で受けられる難病手当（見舞金など）の内容と、申請の流れをわかりやすくまとめました。',
@@ -366,3 +366,152 @@ function oursle_seo_jsonld() {
 		. '</script>' . "\n";
 }
 add_action( 'wp_head', 'oursle_seo_jsonld', 5 );
+
+/**
+ * 検索結果に出すページタイトルの台帳（固定ページのスラッグ => タイトル）。
+ * 管理画面のページ名は短いメニュー用のため、検索されやすい言葉を入れたタイトルをここで指定する。
+ * 画面の見出し（h1）やメニューの文字は変わらない。サイト名「| わたしたちのSLE」は後ろに自動で付く。
+ *
+ * @return array<string, string>
+ */
+function oursle_seo_titles() {
+	return apply_filters(
+		'oursle_seo_titles',
+		array(
+			// SLEについて
+			'menu-sle'      => 'SLEとは？症状・診断・治療まとめ',
+			'about-sle'     => 'SLE（全身性エリテマトーデス）とは',
+			'symptoms'      => 'SLE（全身性エリテマトーデス）の症状｜発熱・関節痛・皮疹など',
+			'complications' => 'SLEで起こりやすい合併症｜ループス腎炎など',
+			'diagnosis'     => 'SLEの診断基準と重症度分類（EULAR/ACR 2019・SLEDAI）',
+			'treatment'     => 'SLEの治療｜ステロイド・免疫抑制剤・生物学的製剤',
+			'remission'     => 'SLEの社会的寛解とは｜患者アンケート',
+
+			// 困っている
+			'menu-support'  => 'SLEで困ったときに（仕事・こころ・妊娠など）',
+			'school-job'    => 'SLEと仕事・学校｜働く・学ぶための工夫',
+			'kokoro-care'   => 'SLEとストレス・こころのケア｜不安やつらさとの向き合い方',
+			'sle-life-tips' => 'SLEと付き合うコツ｜紫外線対策・体調管理',
+			'doctor'        => 'SLEの主治医との信頼関係のつくり方',
+			'care-guide'    => 'SLEの受診の目安｜再燃のサインと判断ポイント',
+			'pregnancy'     => 'SLEの妊娠と出産で知っておきたいこと',
+			'faq'           => 'SLEのよくある質問（再燃・風邪・妊娠・通院）',
+
+			// 調べたい
+			'menu-check'    => 'SLEの検査・お薬・医療費の制度を調べる',
+			'results'       => 'SLEの血液検査の数値の見方｜尿検査・補体・炎症反応',
+			'aboutmedicine' => 'SLEの治療薬一覧｜ステロイド・免疫抑制剤・プラケニル・ロキソニンなど',
+			'system'        => 'SLEの難病申請と医療費の制度｜指定難病の医療費助成など',
+			'jukyuusyahyou' => '指定難病の受給者証で使える割引｜駐車場・施設の減免など',
+			'nanbyouteate'  => '難病手当（見舞金）とは｜SLEで受けられる市区町村の手当',
+			'tourokusyou'   => '難病の登録者証とは｜メリットと申請方法',
+
+			// 仲間さがし
+			'menu-communication' => 'SLEの仲間さがし｜患者どうしでつながる',
+			'openchat'      => 'SLE患者のLINEオープンチャット',
+			'about-me'      => '運営者について｜SLE患者の「わたし」',
+
+			// 参加する（アンケート）
+			'menu-enquete'  => 'SLE患者のあるあるアンケート',
+			'enquete01'     => 'SLE患者のコロナワクチン アンケート結果（第1回）',
+			'enquete02'     => 'SLE患者25名の治療と暮らし アンケート結果（第2回）',
+			'enquete03'     => 'SLE患者14名のお悩みQ&A｜ベンリスタの痛み対策・ムーンフェイスなど',
+			'enquete04'     => 'SLEと仕事｜患者27名に聞いた働き方・休み方・つらいとき',
+
+			// 入口・その他
+			'first'         => 'SLEと初めて診断された方へ',
+			'doubt'         => 'SLEの疑いと言われた方へ',
+			'family'        => 'SLEの方のご家族や身近な方へ',
+		)
+	);
+}
+
+/**
+ * 固定ページの <title>（と OGP のタイトル）を台帳のタイトルに置き換える。
+ *
+ * @param array $parts wp_get_document_title() のタイトル部品。
+ * @return array
+ */
+function oursle_seo_document_title_parts( $parts ) {
+	if ( is_page() && ! is_front_page() ) {
+		$post   = get_queried_object();
+		$titles = oursle_seo_titles();
+		if ( $post instanceof WP_Post && isset( $titles[ $post->post_name ] ) ) {
+			$parts['title'] = $titles[ $post->post_name ];
+		}
+	}
+	return $parts;
+}
+add_filter( 'document_title_parts', 'oursle_seo_document_title_parts' );
+
+/**
+ * リニューアル前（静的HTML時代）のアドレスを、新しいページへ 301 で転送する。
+ * 例: /menu-sle/diagnosis.html → /diagnosis/
+ * 検索の評価や、ほかのサイトからのリンクを新しいページに引きつぐため。
+ */
+function oursle_redirect_legacy_urls() {
+	if ( ! is_404() ) {
+		return;
+	}
+
+	$path = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_PATH );
+	$path = '/' . trim( $path, '/' );
+
+	// 旧サイトのフォルダ名 => 新しいもくじページ。
+	$dirs = array(
+		'/menu-sle'          => '/menu-sle/',
+		'/support-sle'       => '/menu-support/',
+		'/check-sle'         => '/menu-check/',
+		'/communication-sle' => '/menu-communication/',
+		'/enquete'           => '/menu-enquete/',
+	);
+	if ( isset( $dirs[ $path ] ) ) {
+		wp_safe_redirect( home_url( $dirs[ $path ] ), 301 );
+		exit;
+	}
+
+	// 旧サイトのアドレスは「/フォルダ/名前.html」か「/名前.html」の形だけ。
+	if ( ! preg_match( '#^(?:/(?:menu-sle|support-sle|check-sle|communication-sle|enquete|blog))?/([a-z0-9-]+)\.html$#', $path, $m ) ) {
+		return;
+	}
+
+	// ページ名が新しいサイトと違うもの。
+	$special = array(
+		'index'           => '/',
+		'contact-confirm' => '/contact/',
+		'thanks'          => '/contact/',
+	);
+	$slug = $m[1];
+	if ( isset( $special[ $slug ] ) ) {
+		wp_safe_redirect( home_url( $special[ $slug ] ), 301 );
+		exit;
+	}
+
+	// それ以外は、同じ名前の公開中の固定ページがあれば転送する。
+	$page = get_page_by_path( $slug );
+	if ( $page instanceof WP_Post && 'publish' === $page->post_status ) {
+		wp_safe_redirect( get_permalink( $page ), 301 );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'oursle_redirect_legacy_urls', 0 );
+
+/**
+ * サイトマップから、別のページへ転送するだけの投稿（Page Links To で転送先を設定した投稿）を外す。
+ * 同じページが二重に載ったり、転送されるアドレスが載ったりするのを防ぐ。
+ *
+ * @param array  $args      WP_Query の引数。
+ * @param string $post_type 投稿タイプ。
+ * @return array
+ */
+function oursle_sitemap_exclude_link_posts( $args, $post_type ) {
+	if ( 'post' === $post_type || 'page' === $post_type ) {
+		$args['meta_query']   = isset( $args['meta_query'] ) ? (array) $args['meta_query'] : array();
+		$args['meta_query'][] = array(
+			'key'     => '_links_to',
+			'compare' => 'NOT EXISTS',
+		);
+	}
+	return $args;
+}
+add_filter( 'wp_sitemaps_posts_query_args', 'oursle_sitemap_exclude_link_posts', 10, 2 );

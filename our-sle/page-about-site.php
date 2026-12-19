@@ -18,7 +18,7 @@ get_header();
         <a class="logo__link pc_only" href="<?php echo esc_url( home_url( '/' ) ); ?>">
           <img class="logo" src="<?= THEME_URI ?>/assets/images/logo.webp" alt="わたしたちのSLE">
         </a>
-        <h2 class="title">このサイトについて</h2>
+        <h1 class="title">このサイトについて</h1>
         <p class="title-text">わたしのために、あなたのために</p>
       </section>
       <section class="sec01">

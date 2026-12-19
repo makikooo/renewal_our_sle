@@ -56,44 +56,44 @@ get_header();
           あなたひとりだけじゃありません。
         </p>
       </section>
-      <section class="sec04 section about-diagnosis" id="join">
+      <section class="section" id="small-things">
         <h2 class="about-sle__title">
           いま、この瞬間にできる小さなこと<br>
           （1つでもOKです）
         </h2>
-        <p>「がんばる」じゃなくて、「ゆるめる」ためのものです。</p>
+        <p class="about-sle__text">「がんばる」じゃなくて、「ゆるめる」ためのものです。</p>
         <h3 class="bold">
           深呼吸をひとつ
         </h3>
-        <p class="rinsyokensakojinhyou">
+        <p class="about-sle__text">
           うまくできなくても大丈夫。<br>
           息をゆっくり吐くだけでもOKです。
         </p>
         <h3 class="bold">
           検索をいったん閉じる
         </h3>
-        <p class="rinsyokensakojinhyou">
+        <p class="about-sle__text">
           情報は必要だけど、しんどいときは不安が増えやすいです。<br>
           今日は「休む日」でもいい。
         </p>
         <h3 class="bold">
           体を少し温める
         </h3>
-        <p class="rinsyokensakojinhyou">
+        <p class="about-sle__text">
           白湯、温かい飲み物、首やお腹をあたためる。<br>
           心がつらいときほど、体を守るのが効くことがあります。
         </p>
         <h3 class="bold">
           ひとことだけメモする
         </h3>
-        <p class="rinsyokensakojinhyou">
+        <p class="about-sle__text">
           「不安」「疲れた」「今日はしんどい」<br>
           それだけで十分です。言葉にできたら花まる。
         </p>
         
       </section>
       
-      <section class="sec04 section sledai" id="kidney">
+      <section class="section" id="self-blame">
         <h2 class="about-sle__title">
           自分を責めそうなときに、そっと読む言葉
         </h2>
@@ -104,7 +104,7 @@ get_header();
           ・今日を乗り切っただけでも、十分えらい。
         </p>
       </section>
-      <section class="sec04 section sledai" id="kidney">
+      <section class="section" id="tell-someone">
         <h2 class="about-sle__title">
           誰かに伝えるのがしんどいとき（短くてOK）
         </h2>
@@ -118,7 +118,24 @@ get_header();
           「言えない」も、あなたの大事な状態です。
         </p>
       </section>
-      <section class="sec04 section sledai" id="kidney">
+      <section class="section" id="stress">
+        <h2 class="about-sle__title">
+          ストレスとSLEの関係
+        </h2>
+        <p class="about-sle__text">
+          「ストレスで悪くなった気がする」と感じる人は多いです。<br>
+          研究でも、ストレスを強く感じている人ほど、病気の勢いや痛み・疲れが強くなりやすいという報告があります。<br>
+          ただ、ストレスだけで再燃するとまでは言い切れず、研究によって結果が分かれています。<br>
+          だから、「ストレスをためた自分のせい」と責めなくて大丈夫です。<br>
+          <br>
+          ストレスをゼロにするのは無理なので、減らせるところだけ減らせたら十分です。<br>
+          ・眠る時間を守る<br>
+          ・予定をつめこまず、休む日を先に決めておく<br>
+          ・つらいことを、信頼できる人や同じ病気の仲間に話す<br>
+          ・こころのしんどさも、体の症状と同じように主治医に伝えてよい
+        </p>
+      </section>
+      <section class="section" id="consult">
         <h2 class="about-sle__title">
           相談していい目安
         </h2>
@@ -134,7 +151,7 @@ get_header();
           <span class="under_line">※強い不調があるときは、医療機関や相談先につながってください。</span>
         </p>
       </section>
-      <section class="sec04 section sledai" id="kidney">
+      <section class="section" id="not-alone">
         <h2 class="about-sle__title">
           あなたはひとりじゃない
         </h2>

@@ -87,6 +87,7 @@
     '再燃': 'care-guide',
     '再燃の指標': 'care-guide',
     '受信サイン': 'care-guide',
+    '受診サイン': 'care-guide',
     // 妊娠・出産
     '妊娠': 'pregnancy',
     '出産': 'pregnancy',

@@ -84,6 +84,26 @@ get_header();
             A. どちらもありえます。特に免疫を抑える薬を使っている人は感染症も要注意。高熱・息苦しさ・強いだるさがあるなら早めに連絡を。
           </div>
         </details>
+
+        <details class="accordion">
+          <summary class="accordion__title">
+            Q. 風邪をひいたらどうすればいい？
+          </summary>
+          <div class="accordion__menu">
+            A. SLEの治療中は、免疫をおさえる薬の影響で、感染症が重くなりやすいことがあります。風邪などの感染症がきっかけで、再燃することもあります。<br>
+            ・ステロイドは、自分の判断でやめないでください。急にやめると、体に必要なホルモンが足りなくなり、とても危ないことがあります。<br>
+            ・免疫抑制剤などを休むかどうかは、主治医の指示に従ってください。<br>
+            ・市販の風邪薬や痛み止めは、使う前に主治医か薬剤師に相談を。<br>
+            ・水分をとって、しっかり休みましょう。<br>
+            ・高い熱が続く、息苦しい、ぐったりしているときは、早めに病院へ連絡を。<br>
+            ・ふだんから手洗いをして、ワクチンのことも主治医に相談しておくと安心です。<br>
+            風邪のときにどうするかを、元気なときに主治医と決めておくと、いざというときにあわてません。
+          </div>
+          <a class="button update__button" href="<?php echo esc_url( home_url( '/aboutmedicine/' ) ); ?>">
+          <span>お薬についてのページへ</span>
+          <i class="fa-regular fa-circle-right fa-2xl" style="color: #71936d;"></i>
+        </a>
+        </details>
         
         <details class="accordion">
           <summary class="accordion__title">
@@ -93,7 +113,7 @@ get_header();
             A. 例：息苦しい／胸の痛み、強い頭痛や意識がぼんやり、急なむくみ・尿の異常、39℃近い発熱が続く、原因不明の強い腹痛、出血が止まりにくい…など。
           </div>
           <a class="button update__button" href="<?php echo esc_url( home_url( '/care-guide/' ) ); ?>">
-          <span>受信の目安のページへ</span>
+          <span>受診の目安のページへ</span>
           <i class="fa-regular fa-circle-right fa-2xl" style="color: #71936d;"></i>
         </a>
         </details>
@@ -253,8 +273,13 @@ get_header();
             Q. 気持ちが落ち込む。甘えてるのかな？
           </summary>
           <div class="accordion__menu">
-            A. 甘えではないです。慢性疾患は「不安・喪失感」が自然に出やすいです。話せる相手や相談先を増やすのは立派なセルフケアです。
+            A. 甘えではないです。慢性疾患は「不安・喪失感」が自然に出やすいです。話せる相手や相談先を増やすのは立派なセルフケアです。<br>
+            私が管理しているオープンチャットで悩みを分かち合えませんか？
           </div>
+          <a class="button update__button" href="<?php echo esc_url( home_url( '/openchat/' ) ); ?>">
+          <span>オープンチャットのページへ</span>
+          <i class="fa-regular fa-circle-right fa-2xl" style="color: #71936d;"></i>
+        </a>
         </details>
         <details class="accordion">
           <summary class="accordion__title">
