@@ -67,7 +67,7 @@ oursle_med_render(
 						'list',
 						array(
 							'ペントスタチンという薬を使っている人',
-							'前にエンドキサンで、重いアレルギーのような反応（過敏症）が出たことがある人',
+							'前にエンドキサンに含まれる成分で、アレルギーのような反応（過敏症）が出たことがある人',
 							'重い感染症にかかっている人',
 						),
 					),
@@ -143,7 +143,7 @@ oursle_med_render(
 			array( 'エンドキサン錠 患者向医薬品ガイド（2024年2月更新）', 'https://www.info.pmda.go.jp/downfiles/ph/GUI/340018_4211002F1044_1_00G.pdf' ),
 		),
 		'tags'      => array( 'お薬', '免疫抑制' ),
-		'updated'   => '2026-12-19',
+		'updated'   => '2026-12-21',
 		'related'   => array(
 			array( '/treatment/', 'thumbnail_kusuri.webp', 'SLEの治療のサムネイル' ),
 			array( '/symptoms/', 'thumbnail_shoujou.webp', 'SLEの症状のサムネイル' ),

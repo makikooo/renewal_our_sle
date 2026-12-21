@@ -288,7 +288,7 @@ get_header();
               <p class="med-card__generic">アニフロルマブ</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">「I型インターフェロン」の受け皿にくっついて、SLEの病気の勢いをおさえる点滴の薬です。今までの治療で十分に効かないときに、今の治療に足して使います。4週間に1回点滴します。</p>
+              <p class="med-card__text">「I型インターフェロン」の受け皿にくっついて、SLEの病気の勢いをおさえる注射の薬です。今までの治療で十分に効かないときに、今の治療に足して使います。4週間に1回の点滴と、1週間に1回の皮下注射があります。</p>
               <a class="med-card__more" href="<?php echo esc_url( home_url( '/aboutmedicine/safneroo/' ) ); ?>">くわしく見る</a>
             </div>
           </div>
@@ -415,7 +415,7 @@ get_header();
               <p class="med-card__generic">ヘパリン類似物質</p>
             </div>
             <div class="med-card__body">
-              <p class="med-card__text">乾燥肌（皮脂欠乏症）、しもやけ、ケロイド、血行障害による痛みや炎症などに使う塗り薬です。クリーム・ソフト軟膏・ローション・フォームがあります。血が止まりにくい病気の人は使えません。</p>
+              <p class="med-card__text">乾燥肌（皮脂欠乏症）、しもやけ、ケロイド、血行障害による痛みや炎症などに使う塗り薬です。クリーム・ソフト軟膏・ローション・フォームがあります。血友病・血小板減少症・紫斑病など、血が止まりにくい病気の人は使えません。</p>
             </div>
           </div>
           <div class="med-card">
@@ -485,7 +485,7 @@ get_header();
           <a href="<?php echo esc_url( oursle_tag_url( '外用薬' ) ); ?>">#外用薬 </a>
         </div>
         <p class="up-dated__text">
-          作成日・更新日 <time datetime="2026-06-13">2026.06.13</time>
+          作成日・更新日 <time datetime="2026-12-21">2026.12.21</time>
         </p>
       </section>
 

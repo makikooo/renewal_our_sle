@@ -62,7 +62,7 @@ oursle_med_render(
 					array(
 						'list',
 						array(
-							'前にサーティカンや、シロリムスなどの似た薬で、アレルギーのような反応（過敏症）が出たことがある人',
+							'前にサーティカンに含まれる成分や、シロリムスなどの似た薬で、アレルギーのような反応（過敏症）が出たことがある人',
 							'妊娠している、または妊娠しているかもしれない人',
 						),
 					),
@@ -140,7 +140,7 @@ oursle_med_render(
 			array( 'サーティカン錠 患者向医薬品ガイド（2026年11月更新）', 'https://www.info.pmda.go.jp/downfiles/ph/GUI/300242_3999022F1028_1_00G.pdf' ),
 		),
 		'tags'      => array( 'お薬', '免疫抑制剤' ),
-		'updated'   => '2026-12-19',
+		'updated'   => '2026-12-21',
 		'related'   => array(
 			array( '/treatment/', 'thumbnail_kusuri.webp', 'SLEの治療のサムネイル' ),
 			array( '/symptoms/', 'thumbnail_shoujou.webp', 'SLEの症状のサムネイル' ),

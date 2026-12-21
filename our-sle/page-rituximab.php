@@ -45,7 +45,7 @@ oursle_med_render(
 						'list',
 						array(
 							'病院で点滴します。量は、身長と体重から計算した体の表面積や症状に合わせて、主治医が決めます。',
-							'ループス腎炎では、ふつう<span class="bold">1週間おきに4回</span>点滴します。',
+							'ループス腎炎では、ふつう<span class="bold">1週間に1回、合わせて4回</span>点滴します。',
 							'点滴のときの体の反応を防ぐため、点滴の前に、アレルギーの薬・熱をさげる薬・ステロイドなどを使います。',
 						),
 					),
@@ -60,7 +60,7 @@ oursle_med_render(
 					array(
 						'list',
 						array(
-							'前にリツキサンや、マウスのたんぱく質からできた薬で、アレルギーのような反応（過敏症）が出たことがある人',
+							'前にリツキサンに含まれる成分や、マウスのたんぱく質からできた薬で、アレルギーのような反応（過敏症）が出たことがある人',
 							'重い間質性肺炎がある全身性強皮症の人',
 						),
 					),
@@ -126,7 +126,7 @@ oursle_med_render(
 			array( 'リツキサン点滴静注 患者向医薬品ガイド（2026年7月更新）', 'https://www.info.pmda.go.jp/downfiles/ph/GUI/380101_4291407A1035_1_00G.pdf' ),
 		),
 		'tags'      => array( 'お薬', '生物学的製剤', 'ループス腎炎' ),
-		'updated'   => '2026-12-19',
+		'updated'   => '2026-12-21',
 		'related'   => array(
 			array( '/treatment/', 'thumbnail_kusuri.webp', 'SLEの治療のサムネイル' ),
 			array( '/symptoms/', 'thumbnail_shoujou.webp', 'SLEの症状のサムネイル' ),

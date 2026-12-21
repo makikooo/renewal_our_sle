@@ -72,7 +72,7 @@ oursle_med_render(
 					array(
 						'list',
 						array(
-							'前にプログラフで、アレルギーのような反応（過敏症）が出たことがある人',
+							'前にプログラフに含まれる成分で、アレルギーのような反応（過敏症）が出たことがある人',
 							'シクロスポリン（ネオーラルなど）や、ボセンタンという薬を使っている人',
 							'カリウム保持性利尿剤（スピロノラクトンなど）を使っている人',
 							'生ワクチンを使っている人',
@@ -149,7 +149,7 @@ oursle_med_render(
 			array( 'プログラフカプセル 患者向医薬品ガイド（2026年6月更新）', 'https://www.info.pmda.go.jp/downfiles/ph/GUI/800126_3999014M1022_3_00G.pdf' ),
 		),
 		'tags'      => array( 'お薬', '免疫抑制剤', 'ループス腎炎' ),
-		'updated'   => '2026-12-19',
+		'updated'   => '2026-12-21',
 		'related'   => array(
 			array( '/treatment/', 'thumbnail_kusuri.webp', 'SLEの治療のサムネイル' ),
 			array( '/symptoms/', 'thumbnail_shoujou.webp', 'SLEの症状のサムネイル' ),

@@ -63,7 +63,7 @@ oursle_med_render(
 					array(
 						'list',
 						array(
-							'前にネオーラルで、アレルギーのような反応（過敏症）が出たことがある人',
+							'前にネオーラルに含まれる成分で、アレルギーのような反応（過敏症）が出たことがある人',
 							'タクロリムス（プログラフ・グラセプター。ぬり薬はのぞく）を使っている人',
 							'ピタバスタチン・ロスバスタチン（コレステロールの薬）、ボセンタン、アリスキレン、ペマフィブラートを使っている人',
 							'肝臓か腎臓に障害があって、コルヒチンを使っている人',
@@ -144,7 +144,7 @@ oursle_med_render(
 			array( 'ネオーラルカプセル 患者向医薬品ガイド（2026年5月更新）', 'https://www.info.pmda.go.jp/downfiles/ph/GUI/300242_3999004M3021_2_01G.pdf' ),
 		),
 		'tags'      => array( 'お薬', '免疫抑制剤' ),
-		'updated'   => '2026-12-19',
+		'updated'   => '2026-12-21',
 		'related'   => array(
 			array( '/treatment/', 'thumbnail_kusuri.webp', 'SLEの治療のサムネイル' ),
 			array( '/symptoms/', 'thumbnail_shoujou.webp', 'SLEの症状のサムネイル' ),

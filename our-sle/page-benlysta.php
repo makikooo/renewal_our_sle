@@ -149,7 +149,7 @@ $oursle_index_item = static function ( $id, $label ) {
         <h2 class="about-sle__title">使う前に確認すること</h2>
         <h3 class="bold">使えない人</h3>
         <p class="about-sle__text">
-          ・前にベンリスタで、アレルギーのような反応（過敏症）が出たことがある人<br>
+          ・前にベンリスタに含まれる成分で、アレルギーのような反応（過敏症）が出たことがある人<br>
           ・重い感染症にかかっている人<br>
           ・治療が必要な結核にかかっている人
         </p>
@@ -185,7 +185,7 @@ $oursle_index_item = static function ( $id, $label ) {
       <section class="section" id="side-effects">
         <h2 class="about-sle__title">気をつけたい副作用</h2>
         <p class="about-sle__text">
-          まれに、次のような重い副作用が出ることがあります。いくつかの症状が同じころに出たときは、すぐに主治医か薬剤師に相談してください。
+          次のような重い副作用が出ることがあります。いくつかの症状が同じころに出たときは、すぐに主治医か薬剤師に相談してください。
         </p>
         <h3 class="bold">重いアレルギー反応（過敏症）</h3>
         <p class="about-sle__text">
@@ -234,7 +234,7 @@ $oursle_index_item = static function ( $id, $label ) {
           <a href="<?php echo esc_url( oursle_tag_url( '自己注射' ) ); ?>">#自己注射 </a>
         </div>
         <p class="up-dated__text">
-          作成日・更新日 <time datetime="2026-12-19">2026.12.19</time>
+          作成日・更新日 <time datetime="2026-12-21">2026.12.21</time>
         </p>
       </section>
 
